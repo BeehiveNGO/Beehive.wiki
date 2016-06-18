@@ -1,4 +1,6 @@
 Beehive Team Members:
 
-Brent Phillips
+Brent Phillips ([LinkedIn](http://linkedin.com/in/brentophillips))
+
 Aftab Khan
+
