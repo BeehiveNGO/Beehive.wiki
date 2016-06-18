@@ -1,4 +1,4 @@
-Beehive supporters include:
+**Beehive supporters include:**
 
 MetaDesign
 Salesforce
