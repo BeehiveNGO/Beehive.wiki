@@ -1,6 +1,14 @@
 **Beehive team members include:**
 
+Aftab Khan
+
+Alessandra Gallo
+
 Brent Phillips ([LinkedIn](http://linkedin.com/in/brentophillips))
 
-Aftab Khan
+Janet Pak
+
+Jean Pak
+
+
 
