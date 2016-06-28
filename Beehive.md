@@ -2,8 +2,9 @@
 
 ## Contents
 
-Overview
-Background
+- Overview
+
+- Background
 Focus
 Goals
 Participants
