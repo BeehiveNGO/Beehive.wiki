@@ -3,7 +3,6 @@
 ## Contents
 
 - Overview
-
 - Background
 - Focus
 - Goals
