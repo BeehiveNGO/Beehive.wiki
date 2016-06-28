@@ -5,11 +5,11 @@
 - Overview
 
 - Background
-Focus
-Goals
-Participants
-Management
-Contact
+- Focus
+- Goals
+- Participants
+- Management
+- Contact
 
 ##Overview
 
