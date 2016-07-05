@@ -2,7 +2,7 @@ Beehive is a nonprofit, open source initiative bringing together humanitarian or
 
 ## Contributing Code
 
-- [Contact]() us at let us know you'd like to get involved
+- [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) us at let us know you'd like to get involved
 - Follow BeehiveNGO on GitHub
 - Request on GitHub to join a team
 - Join our Slack channel
