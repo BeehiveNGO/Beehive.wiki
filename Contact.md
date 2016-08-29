@@ -1,1 +1,0 @@
-For inquiries or to get involved or join our mailing list contact Beehive at: staff (at) beehive.ngo
