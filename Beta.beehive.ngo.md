@@ -1,0 +1,1 @@
+**Beta.beehive.ngo** is the URL for the beta version of Beehive's data-driven humanitarian crowdfunding platform.
