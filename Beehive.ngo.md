@@ -1,0 +1,1 @@
+**Beehive.ngo** is currently being used as a landing page providing general information about the Beehive initiative.
