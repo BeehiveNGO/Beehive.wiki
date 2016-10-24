@@ -1,1 +1,1 @@
-Beehive is a nonprofit, open source initiative modeled on initiatives like Linux, Python and Mozilla. Beehive was launched by former United Nations staff to bring humanitarian organizations, tech volunteers and supporters together to vastly improve humanitarian crowdfunding.
+**Beehive** is a nonprofit, open source initiative modeled on initiatives like Linux, Python and Mozilla. Beehive was launched by former United Nations staff to bring humanitarian organizations, tech volunteers and supporters together to vastly improve humanitarian crowdfunding.
