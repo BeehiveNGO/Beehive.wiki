@@ -1,0 +1,1 @@
+**Beehive** is an all-volunteer, open source initiative welcoming new members, advisors, mentors and supporting partners.
