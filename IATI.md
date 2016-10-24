@@ -1,0 +1,1 @@
+**IATI** is an open data sharing standard and framework for aid activity reporting used by over 500 humanitarian and development organizations, created by the International Aid Transparency Initiative.
