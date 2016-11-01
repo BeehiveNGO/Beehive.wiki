@@ -1,5 +1,3 @@
-# Code of Conduct
-
 Beehive expects its members to respect the following code of conduct:
 
 ## Our Pledge
