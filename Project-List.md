@@ -12,6 +12,6 @@ Beehive team members are currently working on three principle projects and two a
 
 ##Auxiliary Projects
 
-- [Automated IATI data extraction program](): Python program under development which will extract aid activity data published in compliance with [IATI]() by humanitarian and development organizations
+- [Automated IATI data extraction program](): Python program under development which will extract aid activity data published by humanitarian and development organizations in compliance with [IATI]()
 
 - [Graph Database](): Beehive is experimenting with building a graph database to house IATI data
