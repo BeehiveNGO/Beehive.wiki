@@ -2,11 +2,13 @@ Beehive team members are currently working on three principle projects and two a
 
 ##Principle Projects
 
-- Beehive.ngo: Beehive is currently using Beehive.ngo as a landing page providing basic high-level information about the Beehive initiative while 
+- [Beta.beehive.ngo](): Initial beta version of Beehive's open-data-driven humanitarian crowdfunding platform, used to lay out and test platform features
 
-- Beta.beehive.ngo
-- HXS.ngo
-- ReliefBot.io
+- [Beehive.ngo](): Future release version of Beehive's humanitarian crowdfunding platform, currently being used as a landing page for the Beehive initiative 
+
+- [HXS.ngo]():
+
+- [ReliefBot.io]():
 
 ##Auxiliary Projects
 
