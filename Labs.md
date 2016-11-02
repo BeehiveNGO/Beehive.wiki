@@ -2,16 +2,16 @@ Beehive Labs bring humanitarian actors, tech volunteers, advisors, mentors and s
 
 ##Current Beehive Labs
 
-- [Design Lab](): User Interface and User Experience (UI/UX) 
+- [Design Lab](https://github.com/BeehiveNGO/DesignLab): User Interface and User Experience (UI/UX) 
 
-- [Development Lab](): Development of principle and auxiliary projects and utilities
+- [Development Lab](https://github.com/BeehiveNGO/DevelopmentLab): Development of principle and auxiliary projects and utilities
 
-- [Analysis Lab](): Database design, data analysis and data usage
+- [Analysis Lab](https://github.com/BeehiveNGO/AnalysisLab): Database design, data analysis and data usage
 
-- [AI Lab](): Artificial Intelligence applications
+- [AI Lab](https://github.com/BeehiveNGO/AILab): Artificial Intelligence applications
 
-- [VR Lab](): Data visualization using Augmented and Virtual Reality 
+- [VR Lab](https://github.com/BeehiveNGO/VRLab): Data visualization using Augmented and Virtual Reality 
 
-- [Salesforce Lab](): Salesforce applications supporting aid activity reporting
+- [Salesforce Lab](https://github.com/BeehiveNGO/SalesforceLab): Salesforce applications supporting aid activity reporting
 
-- [Box Lab](): Box applications supporting aid activity reporting
+- [Box Lab](https://github.com/BeehiveNGO/BoxLab): Box applications supporting aid activity reporting
