@@ -1,4 +1,4 @@
-Beehive Labs bring humanitarian actors, tech volunteers, advisors, mentors and supporters together to work on specific thematics.
+Beehive Labs bring humanitarian actors, tech volunteers, advisors, mentors and supporters together to work on specific thematics. On GitHub Beehive members are organized into corresponding [teams](https://github.com/orgs/BeehiveNGO/teams).
 
 ##Current Beehive Labs
 
@@ -15,4 +15,3 @@ Beehive Labs bring humanitarian actors, tech volunteers, advisors, mentors and s
 - [Salesforce Lab]():
 
 - [Box Lab]():
-
