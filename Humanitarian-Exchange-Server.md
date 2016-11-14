@@ -1,1 +1,0 @@
-**Beehive** is building a **Humanitarian Data Exchange Server** to provide developers with a way to power IATI data-driven humanitarian crowdfunding applications.
