@@ -1,4 +1,4 @@
-Beehive Labs bring humanitarian actors, tech volunteers, advisors, mentors and supporters together to discuss and work on specific thematics. On GitHub Beehive members are organized into corresponding [teams](https://github.com/orgs/BeehiveNGO/teams).
+Beehive is organized around community projects and labs. **Labs** bring Beehive members together sharing common interests to carry out collaborative research and development work in specific technical areas. Lab activities are coordinated using GitHub **Issues**, **Milestones** and **Project Boards**.
 
 ##Current Beehive Labs
 
