@@ -8,6 +8,6 @@ IATI was originally created to help track development aid flows. Since it was la
 
 ### How does IATI work?
 
-Basically: IATI provides humanitarian and development organizations with a standardized list of information fields to use to report aid activities, permitting information to be elaborated in granular detail and compared. Organizations publish reports of their activities on their websites and send metadata on the files to IATI, making them accessible to other organizations and applications. Here is an example of a [raw aid activity file]() published in XML and the same file viewed via the [IATI Registry]().
+Basically: IATI provides humanitarian and development organizations with a standardized list of information fields to use to report aid activities, permitting information to be elaborated in granular detail and compared. Organizations publish reports of their activities on their websites and send metadata on the files to IATI, making them accessible to other organizations and applications. Here is an example of a [raw aid activity file](http://iati.oxfam.org.uk/xml/oxfamgb-af.xml) published in XML and the same file viewed via the [IATI Registry](http://preview.iatistandard.org/index.php?url=http%3A//iati.oxfam.org.uk/xml/oxfamgb-af.xml).
 
 Here's a [spreadsheet]() of IATI's information fields and Codelist sub-fields.
