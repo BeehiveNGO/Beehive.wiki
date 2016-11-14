@@ -1,1 +1,0 @@
-Visibility on GitHub and LinkedIn
