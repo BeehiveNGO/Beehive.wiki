@@ -1,1 +1,0 @@
-GitHub notification settings
