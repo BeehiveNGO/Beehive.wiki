@@ -1,4 +1,4 @@
-The United Nations, government development agencies and other entities are pushing to see more humanitarian and development organizations report their aid activities using [IATI]() and for third parties to develop innovative IATI powered applications incentivizing reporting. But IATI's API isn't setup to reliably power data-intensive applications operating at scale.
+The United Nations, government development agencies and other entities are pushing to see more humanitarian and development organizations report their aid activities using [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI) and for third parties to develop innovative IATI powered applications incentivizing reporting. But IATI's API isn't setup to reliably power data-intensive applications operating at scale.
 
 **Humanitarian Exchange Server**
 
