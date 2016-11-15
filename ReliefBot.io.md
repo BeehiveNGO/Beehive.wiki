@@ -1,4 +1,4 @@
-Beehive team members are working together to build the world’s first **intelligent**, **open-data-driven** **humanitarian crowdfunding platform**, powered by aid activity information reported by humanitarian organizations in compliance with the [IATI](http://iatistandard.org) standard.
+Beehive team members are working together to build the world’s first **intelligent**, **open-data-driven** **humanitarian crowdfunding platform**, powered by aid activity information reported by humanitarian organizations in compliance with the [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI) standard.
 
 It will be possible to interact with many of the platform’s features using natural voice commands, spoken out loud or typed via a chatbot style interface.
 
