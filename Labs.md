@@ -1,16 +1,18 @@
-Beehive is organized around community projects and labs. **Labs** bring Beehive members together sharing common interests to carry out collaborative research and development work in specific technical areas. Lab activities are coordinated using GitHub **Issues**, **Milestones** and **Project Boards**.
+Beehive is organized around community [projects](https://github.com/BeehiveNGO/Beehive/wiki/Project-List) and labs. **Labs** bring team members together sharing similar interests and expertise to discuss and test ways of incorporating new uses of technology into Beehive and to develop specialized insight and tools.
+
+Lab activities are coordinated using GitHub **Issues**, **Milestones** and **Project Boards**.
 
 ##Current Beehive Labs
 
-- [Design Lab](https://github.com/BeehiveNGO/DesignLab): User Interface and User Experience (UI/UX) 
+- [Design Lab](https://github.com/BeehiveNGO/DesignLab): UI/UX design and development
 
-- [Development Lab](https://github.com/BeehiveNGO/DevelopmentLab): Development of principle and auxiliary projects and utilities
+- [Development Lab](https://github.com/BeehiveNGO/DevelopmentLab): Front and Backend connected research and development
 
-- [Analysis Lab](https://github.com/BeehiveNGO/AnalysisLab): Database design, data analysis and data usage
+- [Analysis Lab](https://github.com/BeehiveNGO/AnalysisLab): Database design, data analysis and data applications
 
 - [AI Lab](https://github.com/BeehiveNGO/AILab): Artificial Intelligence applications
 
-- [VR Lab](https://github.com/BeehiveNGO/VRLab): Data visualization using Augmented and Virtual Reality 
+- [VR Lab](https://github.com/BeehiveNGO/VRLab): Data visualization, Augmented and Virtual Reality 
 
 - [Salesforce Lab](https://github.com/BeehiveNGO/SalesforceLab): Salesforce applications supporting aid activity reporting
 
