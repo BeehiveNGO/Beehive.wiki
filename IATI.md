@@ -1,13 +1,17 @@
-**IATI** is an open data sharing standard and publishing framework created by the [International Aid Transparency Initiative](http://iatistandard.org) used by over 500 humanitarian and development organizations. Reporting in compliance with IATI makes it possible for organizations to share detailed, machine readable information on aid activities, transactions and results and to make that the information accessible to third party applications like [RSR.Akvo](http://rsr.akvo.org/en/projects/), [Cordaid](https://www.cordaid.org/en/projects/?topics=disaster-response#project-filter-form) and [Open.UNDP](http://open.undp.org/#2016).
+**IATI** is an open data sharing standard and publishing framework created by the [International Aid Transparency Initiative](http://iatistandard.org) that's used by over 500 humanitarian and development organizations.
 
-### Powering Next-generation Applications
+Reporting in compliance with IATI makes it possible for organizations to share detailed, comparable, machine readable information about their aid activities, transactions and results and to make that the information accessible to third party applications similar to [RSR.Akvo](http://rsr.akvo.org/en/projects/), [Cordaid](https://www.cordaid.org/en/projects/?topics=disaster-response#project-filter-form) and [Open.UNDP](http://open.undp.org/#2016).
 
-IATI was originally created to help track development aid flows. Since it was launched in 2008, IATI has expanded to become the humanitarian community's open data sharing standard, mandated by many government development agencies. Today, IATI is more than just a standard and publishing framework, it is an important data source capable of powering a whole new generation of intelligent, open-data-driven humanitarian crowdfunding applications.
+## Powering Next-generation Applications
 
-**Beehive** was launched to build the necessary backend architecture and software frameworks developers need to setup, power and scale IATI applications improving humanitarian crowdfunding and to solve and model how they can serve the humanitarian community.
+IATI was originally created make development aid flows more transparent. Since it was launched in 2008, IATI has expanded to become the humanitarian community's open data sharing standard. Today, organizations’ reporting in compliance with IATI is mandated by many government development agencies.
 
-### How does IATI work?
+Through widespread use and improvements, IATI has become an important data source capable of powering a whole new generation of intelligent, open-data-driven humanitarian applications.
 
-Basically: IATI provides humanitarian and development organizations with a standardized list of information fields to use to report aid activities, permitting information to be elaborated in granular detail and compared. Organizations publish reports of their activities on their websites and send metadata on the files to IATI, making them accessible to other organizations and applications. Here is an example of a [raw aid activity file](http://iati.oxfam.org.uk/xml/oxfamgb-af.xml) published in XML and the same file viewed via the [IATI Registry](http://preview.iatistandard.org/index.php?url=http%3A//iati.oxfam.org.uk/xml/oxfamgb-af.xml).
+## How does IATI work?
 
-Here's a [spreadsheet]() of IATI's information fields and Codelist sub-fields.
+IATI is an innovatively simple reporting system establishing how organizations report their aid activities and publish their aid activity files. Organizations use [standardized information fields and codes](http://iatistandard.org/202/activity-standard/summary-table/) to turn information about their aid activities into machine readable XML then they publish the files online, via their own servers, and send metadata about the files to IATI. IATI then acts as a registry, making the files searchable.
+
+## Examples
+
+Here's how IATI data published by Oxfam looks viewed using IATI's preview tool: [File](http://preview.iatistandard.org/index.php?url=http%3A//iati.oxfam.org.uk/xml/oxfamgb-af.xml). Here is the same file's raw [XML](http://iati.oxfam.org.uk/xml/oxfamgb-af.xml).
