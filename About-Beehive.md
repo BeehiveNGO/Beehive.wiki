@@ -20,4 +20,4 @@ Beehive was launched to bypass inactive stakeholders and turn improving crowdfun
 
 ## Nonprofit Status and Headquarters
 
-Beehive is a fiscally sponsored, 501c3 nonprofit program of [Empowerment Works](http://empowermentworks.org/main.html), empowering stakeholders to innovate solutions to global and local problems collaboratively from the ground up. Beehive is based in San Francisco, California and Geneva, Switzerland.
+Beehive is a fiscally sponsored, 501c3 nonprofit program of [Empowerment Works](http://empowermentworks.org/main.html), an international organization promoting and supporting locally-led solutions to global problems. Beehive is based in San Francisco, California and Geneva, Switzerland.
