@@ -1,4 +1,4 @@
-The United Nations, government development agencies and other entities are pushing to see more humanitarian and development organizations report their aid activities using [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI), an open data sharing standard and framework created by the [International Aid Transparency Initiative](http://iatistandard.org). The same entities are also calling on third parties to help incentivize reporting by develop applications using IATI data in innovative ways beneficial to organizations.
+The United Nations, government development agencies and other entities are pushing to see more humanitarian and development organizations report their aid activities using [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI), an open data sharing standard and framework created by the [International Aid Transparency Initiative](http://iatistandard.org). The same entities are also calling on third parties to help incentivize reporting by developing innovative IATI-data-powered applications useful to organizations in beneficial ways.
 
 ## Probelm
 
