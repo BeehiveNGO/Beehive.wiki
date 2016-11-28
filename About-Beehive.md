@@ -12,6 +12,8 @@ Staff who headed the program restarted it outside of the UN and pivoted it to fo
 
 The humanitarian community has been waiting to see crowdfunding reshape humanitarian financing. But no meaningful effort has been made in ten years, since the emergence of modern crowdfunding, to adapt crowdfunding to serve the specialized needs of professional level humanitarian organizations. During the same period, technology, open data sharing and artificial intelligence have advanced, making it easier to do more to reduce the turnaround time and effort it takes organizations to raise funds to launch and sustain operations.
 
+Without leadership, community involvement and dedicated research and development, the future of humanitarian crowdfunding will remain unreachable.
+
 ## Solution
 
 text
