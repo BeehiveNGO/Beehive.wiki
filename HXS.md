@@ -2,7 +2,7 @@ The United Nations, government development agencies and other entities are pushi
 
 ## Probelm
 
-But IATI's API isn't setup to reliably power data-intensive applications operating at scale.
+IATI's API isn't setup to reliably power data-driven applications.
 
 ## Humanitarian Exchange Server
 
