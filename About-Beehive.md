@@ -2,15 +2,11 @@
 
 Beehive team members are concentrating on building the world’s first open source, open-data-driven **humanitarian crowdfunding platform** and the **backend architecture** and **software frameworks** that developers need to setup, power and scale next generation, intelligent, [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI) compliant, open-data-driven humanitarian crowdfunding applications.
 
-## Mission
-
-text
-
 ## Background
 
 Beehive is an outgrowth of a **United Nations** conceived micro-grants program that was shelved in early development due to a lack of public-private funding.
 
-Inspired by the success of popular crowdfunding platforms like [Kickstarter](https://www.kickstarter.com/), [Tilt](https://www.tilt.com/) and [Indiegogo](https://www.indiegogo.com/), staff who headed the program restarted it outside of the UN and pivoted it to focus on tackling how to employ advances in technology to improve humanitarian financing and help shift the funding of small-scale operations and operational components toward the crowd, bypassing inefficient bilateral and multilateral financing channels geared toward funding larger whole-operations.
+Staff who headed the program restarted it outside of the UN and pivoted it to focus on applying advances in technology to improve humanitarian financing, making it easier to shift the funding of small-scale operations and operational components toward the crowd.
 
 ## Nonprofit Status and Headquarters
 
