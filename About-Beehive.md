@@ -6,7 +6,7 @@ Beehive team members are concentrating on building the world’s first open sour
 
 Beehive is an outgrowth of a United Nations conceived micro-grants program that was shelved in early development due to a lack of public-private funding.
 
-Staff who headed the program restarted it outside of the UN and pivoted it to focus on applying advances in technology to improve humanitarian financing, making it easier to shift the funding of small-scale operations and operational components toward the crowd.
+Staff who headed the program restarted it outside of the UN and pivoted it to focus on applying advances in technology to improve humanitarian financing and help shift the funding of small-scale operations and operational components toward the crowd.
 
 ## Problem
 
