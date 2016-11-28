@@ -16,7 +16,7 @@ Without leadership, community involvement and dedicated research and development
 
 ## Solution
 
-text
+Beehive was launched to bypass inactive stakeholders and turn improving crowdfunding into an open source initiative, modeled on world changing initiatives like Linux, Python and Mozilla.
 
 ## Nonprofit Status and Headquarters
 
