@@ -1,19 +1,19 @@
-Beehive is organized around community projects and labs. **Projects** solve and model how to vastly improve humanitarian crowdfunding and also create tools needed by the Beehive initiative. Project activities are coordinated using GitHub **Issues**, **Milestones** and **Project Boards**.
+Beehive is organized around community projects and labs. **Projects** bring team members together to build deployable tools and applications solving and modeling how to employ technology to vastly improve humanitarian crowdfunding.
 
-Beehive team members are currently working on three principle projects and two auxiliary projects.
+Project activities are coordinated using GitHub **Issues**, **Milestones** and **Project Boards**.
 
 ##Principle Projects
 
-- [Beta.beehive.ngo](): Initial beta version of Beehive's open-data-driven humanitarian crowdfunding platform, used to lay out and test platform features
+- [Beehive.ngo](https://github.com/BeehiveNGO/Beehive/wiki/Beehive.ngo): Release version of Beehive's humanitarian crowdfunding platform, currently being used as a landing page for the Beehive initiative
 
-- [Beehive.ngo](): Future release version of Beehive's humanitarian crowdfunding platform, currently being used as a landing page for the Beehive initiative 
-
-- [HXS.ngo](): Landing page and future API access point for Beehive's Humanitarian Data Exchange Server
-
-- [ReliefBot.io](): Landing page for Beehive's experimental humanitarian chatbot application
+- [Beta.beehive.ngo](https://github.com/BeehiveNGO/Beehive/wiki/Beta.beehive.ngo): Initial beta version being used to develop Beehive.ngo and lay out and test platform features
 
 ##Auxiliary Projects
 
-- [Automated IATI data extraction program](): Python program under development which will extract aid activity data published by humanitarian and development organizations in compliance with [IATI]()
+- [HXS.ngo](https://github.com/BeehiveNGO/Beehive/wiki/HXS): Humanitarian Exchange Server landing page
 
-- [Graph Database](): Beehive is experimenting with building a graph database to house IATI data
+- [IATI Data Extractor](https://github.com/BeehiveNGO/Beehive/wiki/IATI-Data-Extractor): Automated IATI data extraction tool
+
+- [HXQL](https://github.com/BeehiveNGO/Beehive/wiki/HXQL): Humanitarian Exchange Query Language
+
+- [ReliefBot.io](https://github.com/BeehiveNGO/Beehive/wiki/ReliefBot.io): Experimental ReliefBot application
