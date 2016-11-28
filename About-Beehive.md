@@ -8,7 +8,9 @@ text
 
 ## Background
 
-Beehive is an outgrowth of a **United Nations** conceived micro-grants program that was shelved in early development due to a lack of public-private funding. Inspired by the success of popular crowdfunding platforms like [Kickstarter](https://www.kickstarter.com/), [Tilt](https://www.tilt.com/) and [Indiegogo](https://www.indiegogo.com/), staff who headed the program restarted it outside of the UN and pivoted it to focus on tackling how to employ advances in technology to improve humanitarian financing and help shift the funding of small-scale operations and operational components toward the crowd, bypassing inefficient bilateral and multilateral financing channels geared toward funding larger whole-operations.
+Beehive is an outgrowth of a **United Nations** conceived micro-grants program that was shelved in early development due to a lack of public-private funding.
+
+Inspired by the success of popular crowdfunding platforms like [Kickstarter](https://www.kickstarter.com/), [Tilt](https://www.tilt.com/) and [Indiegogo](https://www.indiegogo.com/), staff who headed the program restarted it outside of the UN and pivoted it to focus on tackling how to employ advances in technology to improve humanitarian financing and help shift the funding of small-scale operations and operational components toward the crowd, bypassing inefficient bilateral and multilateral financing channels geared toward funding larger whole-operations.
 
 ## Nonprofit Status and Headquarters
 
