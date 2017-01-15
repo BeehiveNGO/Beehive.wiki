@@ -2,7 +2,7 @@ Beehive can benefit from **fiscal**, **technical** or **in-kind product support*
 
 ## Fiscal Support
 
-Beehive is using [OpenCollective](https://opencollective.com/beehive), a crowdfunding website for open source initiatives, to collect contributions to help cover documented operating expenses. Consider becoming a supporter!
+Beehive is using [OpenCollective](https://opencollective.com/beehive), a crowdfunding website for open source initiatives, to collect contributions to help cover documented operating expenses.
 
 ## Technical and In-kind Support
 
