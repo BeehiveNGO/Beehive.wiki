@@ -1,1 +1,1 @@
-For **general**, **press** or **other inquiries** or to request an invitation to **join** Beehive's team on Slack, contact: staff(at)beehive.ngo
+For general, press or other inquiries or to request an invitation to join Beehive's team on Slack, contact: **staff(at)beehive.ngo**
