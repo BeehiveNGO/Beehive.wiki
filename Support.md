@@ -1,4 +1,4 @@
-Beehive can benefit from **fiscal**, **technical** or **in-kind product support** and from **advising** and **mentoring**.
+Beehive can benefit from fiscal, technical and other support, including advising and mentoring.
 
 ## Fiscal Support
 
@@ -6,16 +6,19 @@ Beehive is using [OpenCollective](https://opencollective.com/beehive), a crowdfu
 
 ## Technical and In-kind Support
 
-Beehive is supported by a growing network of innovative startups and leading technology companies, graciously providing valuable technical aid and complimentary products and services. [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff if your company would like to get involved.
+Beehive is supported by a growing network of innovative startups and leading technology companies, graciously providing valuable technical aid and complimentary products and services. [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff to add your company to our list of [partners](https://github.com/BeehiveNGO/Beehive/wiki/Partners).
 
 ## Advising and Mentoring
 
-Beehive is looking for advisors and mentors willing to formally or informally provide insight and guidance critical to helping Beehive vastly improve humanitarian crowdfunding and advance humanitarian financing technology. [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff to get involved.
+Beehive is looking for advisors and mentors willing to provide insight and guidance critical to helping Beehive vastly improve humanitarian financing technology at the crowdfunding level. Contact [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff to get involved.
 
-Beehive is particularly interested in bringing aboard individuals with expertise in the following areas:
+Beehive is particularly interested in recruiting new advisors and mentors with expertise in the following areas:
 
 - Graph Databases
+- NewsML
+- React
 - Backend Development
 - Payments Architecture
 - Artificial Intelligence
-- Virtual Reality Technology
+- Machine Learning
+- Virtual Reality
