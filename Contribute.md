@@ -1,25 +1,23 @@
-Thanks for taking an interest in **Beehive** and considering getting involved in helping vastly improve crowdfunding resources available to humanitarian organizations and playing a role in advancing humanitarian financing technology.
-
-We're all volunteers with different backgrounds, levels of expertise and amounts of time to contribute. We'd be pleased to see you join our open source community!
+Thanks for considering getting involved in Beehive and helping improve humanitarian crowdfunding.
 
 ### What should I do to get started?
 
-- Get acquainted with [Beehive]() and [IATI]()
-- Review our [overview]() on how Beehive is setup on GitHub
-- Checkout Beehive [Projects]() and [Labs]() and their connected Milestones, Issues and Project Boards
-- Review our [Code of Conduct]()
-- [Contact]() us and introduce yourself
-- Request invitations to join our **Slack** channels and [teams]() on **GitHub**
+- Check out the wiki pages: [about Beehive](https://github.com/BeehiveNGO/Beehive/wiki/About-Beehive) and [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI)
+- Become familiar with Beehive's different [Projects](https://github.com/BeehiveNGO/Beehive/wiki/Project-List) and [Labs](https://github.com/BeehiveNGO/Beehive/wiki/Labs)
+- Review project and lab README files and wiki pages
+- [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff and introduce yourself
+- Request to join "BeehiveNGO" on **Slack** and on **GitHub**
+- Review the following [Code of Conduct](https://github.com/BeehiveNGO/Beehive/wiki/Code-of-Conduct) for open source projects
 
 ###How can I contribute?
 
-- Have a look at our project and lab repos and look for issues labeled "**help wanted**", "**question**" or "**bug**"
-- Select an issue and use comments and Slack channels to let folks know you're interested in helping
-- Create a branch and contribute some code or provide other input
-- For **non-developers**: Consider helping design and test Beehive components, generate and edit content or work with humanitarian organization users
+- On GitHub, check out project and lab repositories, milestones, issues and "project" boards
+- Review issues labeled "**help wanted**", "**question**" or "**bug**"
+- Select an issue and use comments to let us know you're interested in helping
+- Branch a repository and contribute some code or provide other input
 
 ###What else can I do?
 
-- Add Beehive to your volunteer interests on LinkedIn and edit your profile, adding your Beehive role ([here's how]())
-- Follow Beehive on [Social Media]() and introduce your networks to our initiative
-- Consider inviting folks to upport us via [OpenCollective](https://opencollective.com/beehive)
+- Add Beehive to your volunteer interests on LinkedIn and consider adding your Beehive role to your experience
+- Follow Beehive on [Social Media](https://github.com/BeehiveNGO/Beehive/wiki/Social-Media) and help spread the word about our initiative
+- Invite folks to support Beehive via [OpenCollective](https://opencollective.com/beehive)
