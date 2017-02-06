@@ -10,7 +10,7 @@ Lab activities are coordinated using GitHub **Issues**, **Milestones** and **Pro
 
 - [Analysis Lab](https://github.com/BeehiveNGO/AnalysisLab): Database design, data analysis and data applications
 
-- [Reporting Lab](https://github.com/BeehiveNGO/ReportingLab): NewsML standard for humanitarian information
+- [Reporting Lab](https://github.com/BeehiveNGO/ReportingLab): NewsML standard for humanitarian news reporting
 
 - [AI Lab](https://github.com/BeehiveNGO/AILab): Artificial Intelligence applications
 
