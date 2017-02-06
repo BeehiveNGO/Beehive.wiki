@@ -1,6 +1,6 @@
 Beehive is organized around community projects and labs. **Projects** bring team members together to build deployable tools and applications solving and modeling how to employ technology to vastly improve humanitarian crowdfunding.
 
-Project activities are coordinated using GitHub **Issues**, **Milestones** and **Project Boards**.
+Project activities are coordinated using GitHub **Issues**, **Milestones**, **Project Boards** and **Slack Channels**.
 
 ##Principle Projects
 
