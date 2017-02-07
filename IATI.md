@@ -14,4 +14,4 @@ IATI is an innovatively simple reporting system establishing how organizations r
 
 ## Examples
 
-Here's how IATI data published by Oxfam looks viewed using IATI's preview tool: [File](http://preview.iatistandard.org/index.php?url=http%3A//iati.oxfam.org.uk/xml/oxfamgb-af.xml). Here is the same file's raw [XML](http://iati.oxfam.org.uk/xml/oxfamgb-af.xml).
+Here's how IATI data published by Oxfam looks viewed using IATI's preview tool ([File](http://preview.iatistandard.org/index.php?url=http%3A//iati.oxfam.org.uk/xml/oxfamgb-af.xml)). Here is the same file's raw [XML](http://iati.oxfam.org.uk/xml/oxfamgb-af.xml).
