@@ -2,7 +2,7 @@ Thanks for considering getting involved in Beehive and helping improve humanitar
 
 ### What should I do to get started?
 
-- Check out the wiki pages: [about Beehive](https://github.com/BeehiveNGO/Beehive/wiki/About-Beehive) and [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI)
+- Check out the wiki pages: [About Beehive](https://github.com/BeehiveNGO/Beehive/wiki/About-Beehive) and [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI)
 - Become familiar with Beehive's different [Projects](https://github.com/BeehiveNGO/Beehive/wiki/Project-List) and [Labs](https://github.com/BeehiveNGO/Beehive/wiki/Labs)
 - Review project and lab README files and wiki pages
 - [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff and introduce yourself
