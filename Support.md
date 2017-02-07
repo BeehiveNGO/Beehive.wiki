@@ -6,7 +6,7 @@ Beehive is using [OpenCollective](https://opencollective.com/beehive), a crowdfu
 
 ## Technical and In-kind Support
 
-Beehive is supported by a growing network of innovative startups and leading technology companies, graciously providing valuable technical aid and complimentary products and services. [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff to add your company to our list of [partners](https://github.com/BeehiveNGO/Beehive/wiki/Partners).
+Beehive is supported by a growing network of innovative startups and leading technology companies graciously providing valuable technical aid and complimentary products and services. [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff to add your company to our list of [partners](https://github.com/BeehiveNGO/Beehive/wiki/Partners).
 
 ## Advising and Mentoring
 
@@ -14,7 +14,7 @@ Beehive is looking for advisors and mentors willing to provide insight and guida
 
 Beehive is particularly interested in recruiting new advisors and mentors with expertise in the following areas:
 
-- Graph Databases
+- Graph Databases (Neo4j)
 - NewsML
 - React
 - Backend Development
