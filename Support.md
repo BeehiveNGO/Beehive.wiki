@@ -6,7 +6,7 @@ Beehive is using [OpenCollective](https://opencollective.com/beehive), a crowdfu
 
 ## Technical and In-kind Support
 
-Beehive is supported by a growing network of innovative startups and leading technology companies graciously providing valuable technical aid and complimentary products and services. [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff to add your company to our list of [partners](https://github.com/BeehiveNGO/Beehive/wiki/Partners).
+Beehive is supported by a growing network of innovative startups and leading technology companies graciously providing valuable technical aid and complimentary products and services. [Contact](https://github.com/BeehiveNGO/Beehive/wiki/Contact) Beehive staff to add your company to our list of [Partners](https://github.com/BeehiveNGO/Beehive/wiki/Partners).
 
 ## Advising and Mentoring
 
