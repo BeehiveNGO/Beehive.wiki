@@ -1,23 +1,19 @@
-Beehive is a nonprofit, open source initiative launched by former United Nations staff that's bringing humanitarian organizations, tech volunteers and supporters together to **solve** and **model** how to vastly improve humanitarian financing technology at the crowdfunding level.
+Beehive is a nonprofit, open source initiative bringing humanitarian organizations, tech volunteers and supporters together to vastly improve humanitarian financing technology at the crowdfunding level.
 
-Beehive team members are concentrating on building the world’s first open source, open-data-driven **humanitarian crowdfunding platform** and the **backend architecture** and **software frameworks** that developers need to setup, power and scale next generation, intelligent, [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI) compliant, open-data-driven humanitarian crowdfunding applications.
+##Background
 
-## Background
+The Initiative is an outgrowth of a United Nations conceived micro-grants program that was shelved in early development due to a lack of public-private funding.
 
-Beehive is an outgrowth of a United Nations conceived micro-grants program that was shelved in early development due to a lack of public-private funding.
+Staff who headed the program restarted it outside of the UN and pivoted it to focus on solving and modeling how to apply advances in technology to make it easier for humanitarian organizations to get their needs in front of the crowd and turn around funding for operations, bypassing inefficient fundraising channels.
 
-Staff who headed the program restarted it outside of the UN and pivoted it to focus on applying advances in technology to improve humanitarian financing and help shift the funding of small-scale operations and operational components toward the crowd.
+##Focus
 
-## Problem
+Beehive team-members are concentrating on building the backend architecture and software frameworks that developers need to setup, power and scale next generation, [IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI) compliant humanitarian crowdfunding applications and on building the the world’s first open source, open-data-driven humanitarian crowdfunding platform, modeling how humanitarian crowdfunding can be done better. 
 
-The humanitarian community has been waiting to see crowdfunding reshape humanitarian financing. But no meaningful effort has been made in ten years, since the emergence of modern crowdfunding, to adapt crowdfunding to serve the specialized needs of professional level humanitarian organizations. During the same period, technology, open data sharing and artificial intelligence have advanced, making it easier to do more to reduce the turnaround time and effort it takes organizations to raise funds to launch and sustain operations.
+##Projects and Labs
 
-Without leadership, community involvement and dedicated research and development, the future of humanitarian crowdfunding will remain unrealized.
+The initiative is organized around community [Projects](https://github.com/BeehiveNGO/Beehive/wiki/Project-List) and [Labs](https://github.com/BeehiveNGO/Beehive/wiki/Labs). Labs bring team members together sharing similar technology interests to carry out research and development activities while projects build deployable tools and applications.
 
-## Solution
+##Nonprofit Status and Headquarters
 
-Beehive was launched to bypass inactive stakeholders and turn improving humanitarian crowdfunding into an open source initiative, modeled on world changing initiatives like **Linux**, **Python** and **Mozilla**.
-
-## Nonprofit Status and Headquarters
-
-Beehive is a fiscally sponsored, 501c3 nonprofit program of [Empowerment Works](http://empowermentworks.org/main.html), an international organization promoting and supporting locally-led solutions to global problems. Beehive is based in San Francisco, California and Geneva, Switzerland.
+Beehive is a fiscally sponsored, 501c3 nonprofit program of [Empowerment Works](http://empowermentworks.org/main.html), an international organization supporting locally-led solutions to global problems. Beehive is based in San Francisco, California and Geneva, Switzerland.
