@@ -1,4 +1,4 @@
-Beehive is organized around community [projects](https://github.com/BeehiveNGO/Beehive/wiki/Project-List) and labs. **Labs** bring team members together sharing similar interests and expertise to discuss and test ways of incorporating new uses of technology into Beehive and to develop specialized insight and tools.
+Beehive is organized around community [projects](https://github.com/BeehiveNGO/Beehive/wiki/Project-List) and labs. **Labs** bring team members together sharing similar interests and expertise to discuss, research, develop and test ways technology can be innovatively employed to improve humanitarian financing at the crowdfunding level.
 
 Lab activities are coordinated using GitHub **Issues**, **Milestones**, **Project Boards** and **Slack Channels**.
 
