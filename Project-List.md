@@ -16,6 +16,6 @@ Project activities are coordinated using GitHub **Issues**, **Milestones**, **Pr
 
 - [HXQL](https://github.com/BeehiveNGO/Beehive/wiki/HXQL): Humanitarian Exchange Query Language
 
-- [ReliefML]():
+- [ReliefML](https://github.com/BeehiveNGO/Beehive/wiki/ReliefML):
 
 - [ReliefBot.io](https://github.com/BeehiveNGO/Beehive/wiki/ReliefBot.io): Experimental ReliefBot application
