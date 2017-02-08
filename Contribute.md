@@ -18,6 +18,6 @@ Thanks for considering getting involved in Beehive and helping improve humanitar
 
 ###What else can I do?
 
-- Add Beehive to your volunteer interests on LinkedIn and consider adding your work with Beehive to your profile
+- On LinkedIn, add Beehive to your volunteer interests and consider adding Beehive to your experience
 - Follow Beehive on [Social Media](https://github.com/BeehiveNGO/Beehive/wiki/Social-Media) and help spread the word about our initiative
 - Invite folks to support Beehive via [OpenCollective](https://opencollective.com/beehive)
