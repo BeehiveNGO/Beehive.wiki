@@ -4,7 +4,7 @@ Today, out of view of the private sector, over 500 organizations are using this 
 
 ##Mission
 
-Beehive is taking responsibility for helping unlock IATI’s huge transformative potential to vastly improve and reshape humanitarian financing by building the backend architecture and software frameworks that developers need to setup, power and scale a whole new generation of intelligent, open-data-driven humanitarian crowdfunding applications and by solving and modeling how these applications can serve humanitarian organizations and donors actively involved in crisis response.
+Beehive is taking responsibility for helping unlock IATI’s huge transformative potential to vastly improve and reshape humanitarian financing by building the backend architecture and software frameworks that developers need to setup, power and scale a whole new generation of intelligent, open-data-driven humanitarian crowdfunding applications and by solving and modeling how these applications can serve the humanitarian community.
 
 ##Projects and Labs
 
