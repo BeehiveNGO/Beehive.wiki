@@ -1,4 +1,4 @@
-The professional humanitarian community has been working concertedly since 2008 to improve open data sharing and make detailed, comparable information on aid activities, transactions and results accessible to machine applications, laying the technical groundwork needed to innovate humanitarian financing.
+The professional humanitarian community has been working concertedly since 2008 to improve open data sharing and make detailed, comparable information on aid activities, transactions and results accessible to machine applications, laying the technical groundwork needed to innovate humanitarian financing and improve coordination between organizations and donors.
 
 Today, out of view of the private sector, over 500 organizations are using this information sharing channel, developed by the International Aid Transparency Initiative consortium ([IATI](https://github.com/BeehiveNGO/Beehive/wiki/IATI)).
 
