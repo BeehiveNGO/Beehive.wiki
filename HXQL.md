@@ -1,1 +1,0 @@
-HQXL is a Humanitarian Exchange Query Language created by Beehive team members.
