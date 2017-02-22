@@ -6,7 +6,7 @@ Project activities are coordinated using GitHub **Issues**, **Milestones**, **Pr
 
 - [Beehive.ngo](https://github.com/BeehiveNGO/Beehive/wiki/Beehive.ngo): Release version of Beehive's humanitarian crowdfunding platform. (Currently Beehive.ngo is being used as a landing page for the Beehive initiative.)
 
-- [Beta.beehive.ngo](https://github.com/BeehiveNGO/Beehive/wiki/Beta.beehive.ngo): Initial beta version being used to develop Beehive.ngo and lay out and test platform features
+- [Beta.beehive.ngo](https://github.com/BeehiveNGO/Beehive/wiki/Beta.beehive.ngo): Initial beta version being used to develop Beehive.ngo and to lay out and test platform features
 
 ##Auxiliary Projects
 
