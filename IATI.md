@@ -4,7 +4,7 @@ Reporting in compliance with IATI makes it possible for organizations to share d
 
 ## Powering Next-generation Applications
 
-IATI was originally created make development aid flows more transparent. Since it was launched in 2008, IATI has expanded to become the humanitarian community's open data sharing standard. Today, organizations reporting in compliance with IATI is mandated by many government development agencies.
+IATI was originally created make development aid flows more transparent. Since it was launched in 2008, IATI has expanded to become the humanitarian community's open data sharing standard. Today, many government development agencies like the United Kingdom's Department for International Development and the Netherlands Ministry of Foreign Affairs are requiring organizations they support to report their aid activities in compliance with IATI.
 
 Through widespread use and improvements, IATI has become an important data source capable of powering a whole new generation of intelligent, open-data-driven humanitarian applications.
 
