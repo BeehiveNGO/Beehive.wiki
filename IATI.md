@@ -1,6 +1,6 @@
 **IATI** is an open data sharing standard and publishing framework created by the [International Aid Transparency Initiative](http://iatistandard.org) that's used by over 500 humanitarian and development organizations.
 
-Reporting in compliance with IATI makes it possible for organizations to share detailed, comparable, machine readable information about their aid activities, transactions and results and to make that the information accessible to third party applications similar to [RSR.Akvo](http://rsr.akvo.org/en/projects/), [Cordaid](https://www.cordaid.org/en/projects/?topics=disaster-response#project-filter-form) and [Open.UNDP](http://open.undp.org/#2016).
+Reporting in compliance with IATI makes it possible for organizations to share detailed, machine readable information about their aid activities, transactions and results with each other and with donors and other stakeholders in a comparable format and to make that the information accessible to third party applications. See: [RSR.Akvo](http://rsr.akvo.org/en/projects/), [Cordaid](https://www.cordaid.org/en/projects/?topics=disaster-response#project-filter-form) and [Open.UNDP](http://open.undp.org/#2016).
 
 ## Powering Next-generation Applications
 
