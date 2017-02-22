@@ -10,12 +10,10 @@ Project activities are coordinated using GitHub **Issues**, **Milestones**, **Pr
 
 ##Auxiliary Projects
 
-- [HXS](https://github.com/BeehiveNGO/Beehive/wiki/HXS): Humanitarian Exchange Server landing page
+- [HXS](https://github.com/HumanitarianExchangeServer/About): Humanitarian Exchange Server
 
-- [IATI Data Extractor](https://github.com/BeehiveNGO/Beehive/wiki/IATI-Data-Extractor): Automated IATI data extraction tool
+- [HXQL](https://github.com/hxql/About): Humanitarian Exchange Query Language
 
-- [HXQL](https://github.com/BeehiveNGO/Beehive/wiki/HXQL): Humanitarian Exchange Query Language
+- [ReliefML](https://github.com/reliefml/About): A NewsML standard for humanitarian news and needs assessments
 
-- [ReliefML](https://github.com/BeehiveNGO/Beehive/wiki/ReliefML): A NewsML standard for humanitarian news and needs assessments
-
-- [ReliefBot](https://github.com/BeehiveNGO/Beehive/wiki/ReliefBot.io): Experimental ReliefBot application
+- [ReliefBot](https://github.com/BeehiveNGO/Reliefbot.io): Experimental ReliefBot application
