@@ -10,7 +10,7 @@ Through widespread use and improvements, IATI has become an important data sourc
 
 ## How does IATI work?
 
-IATI is an innovatively simple reporting system establishing how organizations report their aid activities and publish their aid activity files. Organizations use [standardized information fields and codes](http://iatistandard.org/202/activity-standard/summary-table/) to turn information about their aid activities into machine readable XML then they publish the files online, via their own servers, and send metadata about the files to IATI. IATI then acts as a registry, making the files searchable.
+IATI is an innovative yet simple reporting system establishing how organizations report their aid activities and publish their aid activity files. Organizations use [standardized information fields and codes](http://iatistandard.org/202/activity-standard/summary-table/) to turn information about their aid activities into machine readable XML then they publish the files online, via their own servers, and send metadata about the files to IATI. IATI then acts as a registry, making the files searchable.
 
 ## Examples
 
