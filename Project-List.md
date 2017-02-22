@@ -14,6 +14,6 @@ Project activities are coordinated using GitHub **Issues**, **Milestones**, **Pr
 
 - [HXQL](https://github.com/hxql/About): Humanitarian Exchange Query Language
 
-- [ReliefML](https://github.com/reliefml/About): A NewsML standard for humanitarian news and needs assessments
+- [ReliefML](https://github.com/reliefml/About): NewsML standard for humanitarian news and needs assessments
 
 - [ReliefBot](https://github.com/BeehiveNGO/Reliefbot.io): Experimental ReliefBot application
